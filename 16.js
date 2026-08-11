@@ -3,6 +3,10 @@ function capitalizarPrimera(str) {
   return str[0].toUpperCase() + str.slice(1);
 }
 
-console.log(capitalizarPrimera("pedro"));
-console.log(capitalizarPrimera("hola mundo"));
-console.log(capitalizarPrimera(""));
+if (typeof require === "undefined" || require.main === module) {
+  console.log(capitalizarPrimera("pedro"));
+  console.log(capitalizarPrimera("hola mundo"));
+  console.log(capitalizarPrimera(""));
+}
+
+if (typeof module !== "undefined") module.exports = { capitalizarPrimera };

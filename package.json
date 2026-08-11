@@ -1,0 +1,10 @@
+{
+  "name": "tarea-",
+  "version": "1.0.0",
+  "description": "Ejercicios de JavaScript",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/",
+    "coverage": "node --test --experimental-test-coverage test/"
+  }
+}

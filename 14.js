@@ -6,6 +6,10 @@ function sumarArregloPosiciones(arr, inicio, fin) {
   return suma;
 }
 
-console.log(sumarArregloPosiciones([1,2,3], 1, 2));
-console.log(sumarArregloPosiciones([1,2,3,4,5,6,7,8,9,10], 3, 6));
-console.log(sumarArregloPosiciones([7,8,9], 0, 0));
+if (typeof require === "undefined" || require.main === module) {
+  console.log(sumarArregloPosiciones([1,2,3], 1, 2));
+  console.log(sumarArregloPosiciones([1,2,3,4,5,6,7,8,9,10], 3, 6));
+  console.log(sumarArregloPosiciones([7,8,9], 0, 0));
+}
+
+if (typeof module !== "undefined") module.exports = { sumarArregloPosiciones };

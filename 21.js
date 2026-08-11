@@ -6,5 +6,9 @@ function pares(arr) {
   return nuevo;
 }
 
-console.log(pares([1,2,3,4,5,6]));
-console.log(pares([]));
+if (typeof require === "undefined" || require.main === module) {
+  console.log(pares([1,2,3,4,5,6]));
+  console.log(pares([]));
+}
+
+if (typeof module !== "undefined") module.exports = { pares };

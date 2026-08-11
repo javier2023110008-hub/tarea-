@@ -19,6 +19,10 @@ function terminanConS(arr) {
   return resultado;
 }
 
-console.log(terminanConS(["pruebas", "arroz", "árbol", "tokens"]));
-console.log(terminanConS(["beta", "delta", "gama"]));
-console.log(terminanConS([]));
+if (typeof require === "undefined" || require.main === module) {
+  console.log(terminanConS(["pruebas", "arroz", "árbol", "tokens"]));
+  console.log(terminanConS(["beta", "delta", "gama"]));
+  console.log(terminanConS([]));
+}
+
+if (typeof module !== "undefined") module.exports = { terminanConS };

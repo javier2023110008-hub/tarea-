@@ -11,6 +11,10 @@ function capitalizar(str) {
   return res.join(" ");
 }
 
-console.log(capitalizar("hola mundo"));
-console.log(capitalizar("make it real"));
-console.log(capitalizar(""));
+if (typeof require === "undefined" || require.main === module) {
+  console.log(capitalizar("hola mundo"));
+  console.log(capitalizar("make it real"));
+  console.log(capitalizar(""));
+}
+
+if (typeof module !== "undefined") module.exports = { capitalizar };

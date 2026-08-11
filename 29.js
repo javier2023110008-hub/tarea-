@@ -6,6 +6,10 @@ function numAsteriscos(arr) {
   return cont;
 }
 
-console.log(numAsteriscos(['', '*', '', '*']));
-console.log(numAsteriscos(['*', '*', '*']));
-console.log(numAsteriscos([]));
+if (typeof require === "undefined" || require.main === module) {
+  console.log(numAsteriscos(['', '*', '', '*']));
+  console.log(numAsteriscos(['*', '*', '*']));
+  console.log(numAsteriscos([]));
+}
+
+if (typeof module !== "undefined") module.exports = { numAsteriscos };

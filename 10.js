@@ -6,6 +6,10 @@ function numeroDeCaracteres(str, char) {
   return contador;
 }
 
-console.log(numeroDeCaracteres("Hola Mundo", "o"));
-console.log(numeroDeCaracteres("MMMMM", "m"));
-console.log(numeroDeCaracteres("eeee", "e"));
+if (typeof require === "undefined" || require.main === module) {
+  console.log(numeroDeCaracteres("Hola Mundo", "o"));
+  console.log(numeroDeCaracteres("MMMMM", "m"));
+  console.log(numeroDeCaracteres("eeee", "e"));
+}
+
+if (typeof module !== "undefined") module.exports = { numeroDeCaracteres };

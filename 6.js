@@ -5,7 +5,11 @@ function fizzBuzz(n) {
   return n;
 }
 
-console.log(fizzBuzz(6));
-console.log(fizzBuzz(20));
-console.log(fizzBuzz(30));
-console.log(fizzBuzz(8));
+if (typeof require === "undefined" || require.main === module) {
+  console.log(fizzBuzz(6));
+  console.log(fizzBuzz(20));
+  console.log(fizzBuzz(30));
+  console.log(fizzBuzz(8));
+}
+
+if (typeof module !== "undefined") module.exports = { fizzBuzz };

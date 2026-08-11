@@ -6,5 +6,9 @@ function duplicar(arr) {
   return nuevo;
 }
 
-console.log(duplicar([1,2,3]));
-console.log(duplicar([]));
+if (typeof require === "undefined" || require.main === module) {
+  console.log(duplicar([1,2,3]));
+  console.log(duplicar([]));
+}
+
+if (typeof module !== "undefined") module.exports = { duplicar };

@@ -8,8 +8,12 @@ function numAsteriscosMatriz(matriz) {
   return cont;
 }
 
-console.log(numAsteriscosMatriz([
-  ['*', '', '*'],
-  ['', '*', ''],
-  ['*', '', '*']
-]));
+if (typeof require === "undefined" || require.main === module) {
+  console.log(numAsteriscosMatriz([
+    ['*', '', '*'],
+    ['', '*', ''],
+    ['*', '', '*']
+  ]));
+}
+
+if (typeof module !== "undefined") module.exports = { numAsteriscosMatriz };
