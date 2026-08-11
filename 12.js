@@ -1,9 +1,7 @@
+const { multiplicar } = typeof require === "function" ? require("./utils.js") : globalThis.Utils;
+
 function multiplicarArreglo(arr) {
-  let resultado = 1;
-  for (let i = 0; i < arr.length; i++) {
-    resultado *= arr[i];
-  }
-  return resultado;
+  return multiplicar(arr);
 }
 
 console.log(multiplicarArreglo([4,1,2,3]));

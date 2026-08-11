@@ -1,6 +1,7 @@
+const { capitalizarPalabra } = typeof require === "function" ? require("./utils.js") : globalThis.Utils;
+
 function capitalizarPrimera(str) {
-  if (str === "") return "";
-  return str[0].toUpperCase() + str.slice(1);
+  return capitalizarPalabra(str);
 }
 
 console.log(capitalizarPrimera("pedro"));

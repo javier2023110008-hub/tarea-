@@ -1,9 +1,7 @@
+const { menor } = typeof require === "function" ? require("./utils.js") : globalThis.Utils;
+
 function min(arr) {
-  let menor = arr[0];
-  for (let i = 1; i < arr.length; i++) {
-    if (arr[i] < menor) menor = arr[i];
-  }
-  return menor;
+  return menor(arr);
 }
 
 console.log(min([3,9,6]));

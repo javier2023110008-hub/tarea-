@@ -1,9 +1,7 @@
+const { contarOcurrencias } = typeof require === "function" ? require("./utils.js") : globalThis.Utils;
+
 function numeroDeAes(str) {
-  let contador = 0;
-  for (let i = 0; i < str.length; i++) {
-    if (str[i] === "a") contador++;
-  }
-  return contador;
+  return contarOcurrencias(str, "a");
 }
 
 console.log(numeroDeAes("abracadabra"));
