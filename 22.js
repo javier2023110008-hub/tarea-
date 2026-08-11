@@ -6,5 +6,9 @@ function posiciones(arr) {
   return pos;
 }
 
-console.log(posiciones([1,2,3,4,5,6]));
-console.log(posiciones([]));
+if (typeof require === "undefined" || require.main === module) {
+  console.log(posiciones([1,2,3,4,5,6]));
+  console.log(posiciones([]));
+}
+
+if (typeof module !== "undefined") module.exports = { posiciones };

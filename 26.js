@@ -6,8 +6,12 @@ function imprimirMatriz(matriz) {
   }
 }
 
-imprimirMatriz([
-  [1,2,3],
-  [4,5,6],
-  [7,8,9]
-]);
+if (typeof require === "undefined" || require.main === module) {
+  imprimirMatriz([
+    [1,2,3],
+    [4,5,6],
+    [7,8,9]
+  ]);
+}
+
+if (typeof module !== "undefined") module.exports = { imprimirMatriz };

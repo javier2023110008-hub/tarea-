@@ -47,5 +47,9 @@ function palabrasANumeros(arr) {
   return resultado;
 }
 
-console.log(palabrasANumeros(["cero","uno","dos","tres","what?","cuatro"]));
-console.log(palabrasANumeros(["cinco","seis","siete","ocho","nueve"]));
+if (typeof require === "undefined" || require.main === module) {
+  console.log(palabrasANumeros(["cero","uno","dos","tres","what?","cuatro"]));
+  console.log(palabrasANumeros(["cinco","seis","siete","ocho","nueve"]));
+}
+
+if (typeof module !== "undefined") module.exports = { palabrasANumeros };

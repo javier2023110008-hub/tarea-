@@ -6,6 +6,10 @@ function contarRango(inicio, fin) {
   return contador;
 }
 
-console.log(contarRango(1, 9));
-console.log(contarRango(1332, 8743));
-console.log(contarRango(5, 6));
+if (typeof require === "undefined" || require.main === module) {
+  console.log(contarRango(1, 9));
+  console.log(contarRango(1332, 8743));
+  console.log(contarRango(5, 6));
+}
+
+if (typeof module !== "undefined") module.exports = { contarRango };

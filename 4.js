@@ -4,5 +4,9 @@ function imprimirArreglo() {
   }
 }
 
-// código de prueba
-imprimirArreglo(1,"Hola",2,"Mundo");
+if (typeof require === "undefined" || require.main === module) {
+  // código de prueba
+  imprimirArreglo(1,"Hola",2,"Mundo");
+}
+
+if (typeof module !== "undefined") module.exports = { imprimirArreglo };

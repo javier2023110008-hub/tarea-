@@ -6,6 +6,10 @@ function numeroDeAes(str) {
   return contador;
 }
 
-console.log(numeroDeAes("abracadabra"));
-console.log(numeroDeAes("etinol"));
-console.log(numeroDeAes(""));
+if (typeof require === "undefined" || require.main === module) {
+  console.log(numeroDeAes("abracadabra"));
+  console.log(numeroDeAes("etinol"));
+  console.log(numeroDeAes(""));
+}
+
+if (typeof module !== "undefined") module.exports = { numeroDeAes };

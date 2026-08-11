@@ -16,6 +16,10 @@ function empiezanConA(arr) {
   return resultado;
 }
 
-console.log(empiezanConA(["beta", "alfa", "Arbol", "gama"]));
-console.log(empiezanConA(["beta", "delta", "gama"]));
-console.log(empiezanConA([]));
+if (typeof require === "undefined" || require.main === module) {
+  console.log(empiezanConA(["beta", "alfa", "Arbol", "gama"]));
+  console.log(empiezanConA(["beta", "delta", "gama"]));
+  console.log(empiezanConA([]));
+}
+
+if (typeof module !== "undefined") module.exports = { empiezanConA };

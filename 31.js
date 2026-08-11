@@ -20,6 +20,10 @@ function distancia(a, b) {
   return contador;
 }
 
-console.log(distancia("hola", "hola"));
-console.log(distancia("sol", "tol"));
-console.log(distancia("carro", "correr"));
+if (typeof require === "undefined" || require.main === module) {
+  console.log(distancia("hola", "hola"));
+  console.log(distancia("sol", "tol"));
+  console.log(distancia("carro", "correr"));
+}
+
+if (typeof module !== "undefined") module.exports = { distancia };

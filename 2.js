@@ -5,7 +5,11 @@ function calcularImpuestos(edad, ingresos) {
   return 0;
 }
 
-console.log(calcularImpuestos(18, 1000));
-console.log(calcularImpuestos(40, 10000));
-console.log(calcularImpuestos(17, 5000));
-console.log(calcularImpuestos(30, 500));
+if (typeof require === "undefined" || require.main === module) {
+  console.log(calcularImpuestos(18, 1000));
+  console.log(calcularImpuestos(40, 10000));
+  console.log(calcularImpuestos(17, 5000));
+  console.log(calcularImpuestos(30, 500));
+}
+
+if (typeof module !== "undefined") module.exports = { calcularImpuestos };

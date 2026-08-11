@@ -9,5 +9,9 @@ function transcribir(adn) {
   return arn;
 }
 
-console.log(transcribir("ACGT"));
-console.log(transcribir("ACGTGGTCTTAA"));
+if (typeof require === "undefined" || require.main === module) {
+  console.log(transcribir("ACGT"));
+  console.log(transcribir("ACGTGGTCTTAA"));
+}
+
+if (typeof module !== "undefined") module.exports = { transcribir };
