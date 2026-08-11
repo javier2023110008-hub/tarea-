@@ -1,9 +1,7 @@
+const { filtrar } = typeof require === "function" ? require("./utils.js") : globalThis.Utils;
+
 function removerCeros(arr) {
-  let nuevo = [];
-  for (let i = 0; i < arr.length; i++) {
-    if (arr[i] !== 0) nuevo.push(arr[i]);
-  }
-  return nuevo;
+  return filtrar(arr, (n) => n !== 0);
 }
 
 console.log(removerCeros([0,1,0,2,0,3]));

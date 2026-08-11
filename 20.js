@@ -1,31 +1,11 @@
+const { transformarCaracteres } = typeof require === "function" ? require("./utils.js") : globalThis.Utils;
+
+const SUSTITUCIONES = { a: "4", e: "3", i: "1", o: "0" };
+
 function password(str) {
-  let resultado = "";
-  str = str.toLowerCase();
-
-  for (let i = 0; i < str.length; i++) {
-    let letra = str[i];
-
-    if (letra === " ") continue;
-
-    switch (letra) {
-      case "a":
-        resultado += "4";
-        break;
-      case "e":
-        resultado += "3";
-        break;
-      case "i":
-        resultado += "1";
-        break;
-      case "o":
-        resultado += "0";
-        break;
-      default:
-        resultado += letra;
-    }
-  }
-
-  return resultado;
+  return transformarCaracteres(str.toLowerCase(), SUSTITUCIONES, (letra) =>
+    letra === " " ? "" : letra
+  );
 }
 
 // código de prueba

@@ -1,19 +1,7 @@
+const { filtrar, primeraLetra } = typeof require === "function" ? require("./utils.js") : globalThis.Utils;
+
 function empiezanConA(arr) {
-  let resultado = [];
-
-  for (let i = 0; i < arr.length; i++) {
-    let palabra = arr[i];
-
-    if (palabra.length > 0) {
-      let primeraLetra = palabra.charAt(0).toLowerCase();
-
-      if (primeraLetra === "a") {
-        resultado.push(palabra);
-      }
-    }
-  }
-
-  return resultado;
+  return filtrar(arr, (palabra) => primeraLetra(palabra).toLowerCase() === "a");
 }
 
 console.log(empiezanConA(["beta", "alfa", "Arbol", "gama"]));

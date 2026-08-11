@@ -1,9 +1,7 @@
+const { contarOcurrencias } = typeof require === "function" ? require("./utils.js") : globalThis.Utils;
+
 function numAsteriscos(arr) {
-  let cont = 0;
-  for (let i = 0; i < arr.length; i++) {
-    if (arr[i] === "*") cont++;
-  }
-  return cont;
+  return contarOcurrencias(arr, "*");
 }
 
 console.log(numAsteriscos(['', '*', '', '*']));

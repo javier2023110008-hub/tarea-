@@ -1,23 +1,8 @@
+const { contarSi, mayor, rango } = typeof require === "function" ? require("./utils.js") : globalThis.Utils;
+
 function distancia(a, b) {
-
-  let contador = 0;
-  let longitud;
-
-  if (a.length > b.length) {
-    longitud = a.length;
-  } else {
-    longitud = b.length;
-  }
-
-  for (let i = 0; i < longitud; i++) {
-
-    if (a[i] !== b[i]) {
-      contador = contador + 1;
-    }
-
-  }
-
-  return contador;
+  const longitud = mayor([a.length, b.length]);
+  return contarSi(rango(0, longitud - 1), (i) => a[i] !== b[i]);
 }
 
 console.log(distancia("hola", "hola"));

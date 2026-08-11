@@ -1,9 +1,7 @@
+const { contarOcurrencias } = typeof require === "function" ? require("./utils.js") : globalThis.Utils;
+
 function numeroDeCaracteres(str, char) {
-  let contador = 0;
-  for (let i = 0; i < str.length; i++) {
-    if (str[i] === char) contador++;
-  }
-  return contador;
+  return contarOcurrencias(str, char);
 }
 
 console.log(numeroDeCaracteres("Hola Mundo", "o"));

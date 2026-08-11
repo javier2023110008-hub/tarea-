@@ -1,9 +1,7 @@
+const { mayor } = typeof require === "function" ? require("./utils.js") : globalThis.Utils;
+
 function max(arr) {
-  let mayor = arr[0];
-  for (let i = 1; i < arr.length; i++) {
-    if (arr[i] > mayor) mayor = arr[i];
-  }
-  return mayor;
+  return mayor(arr);
 }
 
 console.log(max([3,9,6]));

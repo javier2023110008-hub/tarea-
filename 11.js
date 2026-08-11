@@ -1,9 +1,7 @@
+const { sumar } = typeof require === "function" ? require("./utils.js") : globalThis.Utils;
+
 function sumarArreglo(arr) {
-  let suma = 0;
-  for (let i = 0; i < arr.length; i++) {
-    suma += arr[i];
-  }
-  return suma;
+  return sumar(arr);
 }
 
 console.log(sumarArreglo([3, 1, 2]));

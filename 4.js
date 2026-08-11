@@ -1,7 +1,7 @@
+const { mapear } = typeof require === "function" ? require("./utils.js") : globalThis.Utils;
+
 function imprimirArreglo() {
-  for (let i = 0; i < arguments.length; i++) {
-    console.log(arguments[i]);
-  }
+  mapear(arguments, (valor) => console.log(valor));
 }
 
 // código de prueba

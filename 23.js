@@ -1,9 +1,7 @@
+const { mapear } = typeof require === "function" ? require("./utils.js") : globalThis.Utils;
+
 function duplicar(arr) {
-  let nuevo = [];
-  for (let i = 0; i < arr.length; i++) {
-    nuevo.push(arr[i] * 2);
-  }
-  return nuevo;
+  return mapear(arr, (n) => n * 2);
 }
 
 console.log(duplicar([1,2,3]));
