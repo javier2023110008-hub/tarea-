@@ -1,4 +1,7 @@
 function palabrasANumeros(arr) {
+  if (!Array.isArray(arr)) {
+    throw new TypeError("palabrasANumeros: se esperaba un arreglo, se recibió " + typeof arr);
+  }
 
   let resultado = [];
   let posicion = 0;
@@ -6,6 +9,10 @@ function palabrasANumeros(arr) {
   for (let i = 0; i < arr.length; i++) {
 
     let palabra = arr[i];
+
+    if (typeof palabra !== "string") {
+      throw new TypeError("palabrasANumeros: el elemento en la posición " + i + " no es un string");
+    }
 
     if (palabra === "cero") {
       resultado[posicion] = 0;
@@ -38,6 +45,7 @@ function palabrasANumeros(arr) {
       resultado[posicion] = 9;
 
     } else {
+      // el ejercicio pide -1 para palabras desconocidas
       resultado[posicion] = -1;
     }
 
@@ -49,3 +57,9 @@ function palabrasANumeros(arr) {
 
 console.log(palabrasANumeros(["cero","uno","dos","tres","what?","cuatro"]));
 console.log(palabrasANumeros(["cinco","seis","siete","ocho","nueve"]));
+
+try {
+  palabrasANumeros(["cero", 1]);
+} catch (error) {
+  console.log(error.message);
+}

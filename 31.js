@@ -1,4 +1,7 @@
 function distancia(a, b) {
+  if (typeof a !== "string" || typeof b !== "string") {
+    throw new TypeError("distancia: se esperaban dos strings");
+  }
 
   let contador = 0;
   let longitud;
@@ -23,3 +26,9 @@ function distancia(a, b) {
 console.log(distancia("hola", "hola"));
 console.log(distancia("sol", "tol"));
 console.log(distancia("carro", "correr"));
+
+try {
+  distancia("hola", 123);
+} catch (error) {
+  console.log(error.message);
+}
